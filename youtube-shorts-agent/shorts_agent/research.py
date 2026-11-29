@@ -72,7 +72,8 @@ class NicheReport:
 
 
 def _get(endpoint: str, params: dict, api_key: str) -> dict:
-    resp = requests.get(f"{YT_API}/{endpoint}", params={**params, "key": api_key}, timeout=30)
+    # Key goes in a header (Google accepts X-Goog-Api-Key) so it never appears in URLs or logs.
+    resp = requests.get(f"{YT_API}/{endpoint}", params=params, headers={"X-Goog-Api-Key": api_key}, timeout=30)
     if resp.status_code != 200:
         try:
             msg = resp.json()["error"]["message"]

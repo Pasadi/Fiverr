@@ -68,6 +68,14 @@ Get one at https://console.anthropic.com/ and set `ANTHROPIC_API_KEY` in `.env`.
 > (https://support.google.com/youtube/contact/yt_api_form). Until it's approved, upload with
 > `--privacy private` and switch videos to public in YouTube Studio.
 
+### 3b. Posting from a phone (no computer)
+1. In Google Cloud, create the OAuth client as **TVs and Limited Input devices** instead of Desktop app.
+2. Set `YOUTUBE_CLIENT_ID` and `YOUTUBE_CLIENT_SECRET` (in `.env`, or as environment variables of a
+   cloud session).
+3. Run `python -m shorts_agent login`. It prints a short code: open **google.com/device** on your phone,
+   enter it, and allow access. The sign-in is saved to `token.json`.
+4. For unattended runs where `token.json` isn't kept, set `YOUTUBE_REFRESH_TOKEN` as well.
+
 ### 4. Optional: Pexels key (only for `--visuals stock`)
 A free key from https://www.pexels.com/api/ goes in `PEXELS_API_KEY`.
 

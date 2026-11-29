@@ -171,7 +171,7 @@ def step_upload(s: Settings, args, run_dir: Path) -> str | None:
         if ask(f"Upload {video} as {args.privacy}? (y/n)", "y").lower() not in ("y", "yes"):
             log("Skipped upload.")
             return None
-    yt = uploader.get_service(s.client_secrets_file, s.token_file)
+    yt = uploader.get_service(s.client_secrets_file, s.token_file, log=log)
     log("Uploading to YouTube...")
     vid = uploader.upload_video(yt, video, title=meta["title"], description=meta["description"], tags=meta["tags"],
                                 category_id=meta["category_id"], language=s.language, privacy=args.privacy,
@@ -227,6 +227,8 @@ def build_parser() -> argparse.ArgumentParser:
         sp.add_argument("--no-comment", action="store_true", help="don't post the engagement comment")
         sp.add_argument("--no-playlist", action="store_true", help="don't add to a niche playlist")
 
+    sub.add_parser("login", help="sign in to your YouTube channel (works from a phone)")
+
     r = sub.add_parser("research", help="rank niches by opportunity")
     research_opts(r)
 
@@ -252,7 +254,17 @@ def main(argv: list[str] | None = None) -> int:
     s = Settings.from_env()
     s.output_dir.mkdir(parents=True, exist_ok=True)
 
-    if args.cmd == "research":
+    if args.cmd == "login":
+        from . import uploader
+
+        creds = uploader.get_credentials(s.client_secrets_file, s.token_file, log=log)
+        from googleapiclient.discovery import build
+
+        me = build("youtube", "v3", credentials=creds, cache_discovery=False).channels().list(
+            part="snippet", mine=True).execute()
+        names = [c["snippet"]["title"] for c in me.get("items", [])]
+        log(f"Connected to channel: {', '.join(names) or '(no channel on this account)'}")
+    elif args.cmd == "research":
         step_research(s, args)
     elif args.cmd == "create":
         for rep in pick_reports(s, args):

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 
 import anthropic
 from pydantic import BaseModel, Field
@@ -93,7 +94,9 @@ How a strong Short is built:
 
 
 def _client() -> anthropic.Anthropic:
-    return anthropic.Anthropic()
+    # Cloud sessions don't pass ANTHROPIC_API_KEY through, so CLAUDE_API_KEY works as a fallback.
+    key = os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("CLAUDE_API_KEY")
+    return anthropic.Anthropic(api_key=key) if key else anthropic.Anthropic()
 
 
 def _call_json(model: str, system: str, user: str, schema: dict, effort: str = "high") -> dict:

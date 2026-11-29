@@ -49,6 +49,7 @@ cp .env.example .env   # then fill in the keys
 
 ### 1. Claude API key
 Get one at https://console.anthropic.com/ and set `ANTHROPIC_API_KEY` in `.env`.
+In a Claude Code cloud environment, save it as `CLAUDE_API_KEY` instead: `ANTHROPIC_API_KEY` isn't passed into cloud sessions.
 
 ### 2. YouTube Data API key (research)
 1. Go to https://console.cloud.google.com/ and create a project.

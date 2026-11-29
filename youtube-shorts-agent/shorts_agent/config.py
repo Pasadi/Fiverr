@@ -45,7 +45,7 @@ class Settings:
             token_file=Path(env("YOUTUBE_TOKEN_FILE", "token.json")),
             output_dir=Path(env("OUTPUT_DIR", "output")),
             claude_model=env("CLAUDE_MODEL", "claude-opus-5-5"),
-            tts_voice=env("TTS_VOICE", "en-US-AndrewMultilingualNeural"),
+            tts_voice=env("TTS_VOICE", "en-US-AndrewNeural"),
             region_code=env("REGION_CODE", "US"),
             language=env("LANGUAGE", "en"),
             caption_font=env("CAPTION_FONT", "DejaVu Sans"),

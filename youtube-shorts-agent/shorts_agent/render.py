@@ -162,11 +162,12 @@ def build_short(script: ShortScript, run_dir: Path, *, voice: str, font: str,
     work.mkdir(parents=True, exist_ok=True)
 
     # 1) voiceover, one file per beat so beat timing is exact
-    speeches, all_words, headlines = [], [], []
+    all_words, headlines = [], []
     t = 0.0
-    for i, beat in enumerate(script.beats):
-        sp = tts.synthesize(beat.narration.strip(), work / f"voice_{i:02d}", voice)
-        speeches.append(sp)
+    for f in work.glob("voice_*"):
+        f.unlink()  # never mix voice files from an earlier render
+    speeches = tts.synthesize_all([b.narration.strip() for b in script.beats], work, voice, log=log)
+    for i, (beat, sp) in enumerate(zip(script.beats, speeches)):
         dur = sp.duration + BEAT_GAP
         all_words += [tts.Word(w.text, w.start + t, w.end + t) for w in sp.words]
         headlines.append((t, t + dur, beat.on_screen_text))

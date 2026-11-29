@@ -1,0 +1,15 @@
+{
+  "video": "output/20261129_101057_psychology-facts/short.mp4",
+  "captions_srt": "output/20261129_101057_psychology-facts/captions.srt",
+  "duration_s": 39.5,
+  "tts_engine": "edge-tts (en-US-AndrewNeural)",
+  "backgrounds": [
+    "cartoon",
+    "cartoon",
+    "cartoon",
+    "cartoon",
+    "cartoon",
+    "cartoon",
+    "cartoon"
+  ]
+}

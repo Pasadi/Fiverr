@@ -1,0 +1,149 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,DejaVu Sans,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,140,0,1
+Style: Headline,DejaVu Sans,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,-1,0,0,0,100,100,0,0,3,18,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:04.92,Headline,,0,0,0,,{\pos(540,300)\fad(150,100)}5 FACTS ABOUT\NYOU
+Dialogue: 1,0:00:04.92,0:00:11.26,Headline,,0,0,0,,{\pos(540,300)\fad(150,100)}MISTAKES MAKE\NYOU LIKABLE
+Dialogue: 1,0:00:11.26,0:00:18.53,Headline,,0,0,0,,{\pos(540,300)\fad(150,100)}NOBODY'S\NWATCHING YOU
+Dialogue: 1,0:00:18.53,0:00:24.50,Headline,,0,0,0,,{\pos(540,300)\fad(150,100)}ASK FOR A FAVOR
+Dialogue: 1,0:00:24.50,0:00:28.70,Headline,,0,0,0,,{\pos(540,300)\fad(150,100)}REPETITION =\NLOVE
+Dialogue: 1,0:00:28.70,0:00:35.33,Headline,,0,0,0,,{\pos(540,300)\fad(150,100)}WHY YOU'RE STILL\NHERE
+Dialogue: 1,0:00:35.33,0:00:39.50,Headline,,0,0,0,,{\pos(540,300)\fad(150,100)}WHICH ONE GOT\NYOU?
+Dialogue: 2,0:00:00.10,0:00:00.41,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}FIVE{\c&H00FFFFFF&} PSYCHOLOGY
+Dialogue: 2,0:00:00.41,0:00:01.12,Caption,,0,0,0,,{\pos(500,1460)}FIVE {\c&H0000D4FF&}PSYCHOLOGY{\c&H00FFFFFF&}
+Dialogue: 2,0:00:01.05,0:00:01.43,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}FACTS{\c&H00FFFFFF&} ABOUT HUMAN
+Dialogue: 2,0:00:01.43,0:00:01.65,Caption,,0,0,0,,{\pos(500,1460)}FACTS {\c&H0000D4FF&}ABOUT{\c&H00FFFFFF&} HUMAN
+Dialogue: 2,0:00:01.65,0:00:02.01,Caption,,0,0,0,,{\pos(500,1460)}FACTS ABOUT {\c&H0000D4FF&}HUMAN{\c&H00FFFFFF&}
+Dialogue: 2,0:00:01.94,0:00:02.54,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}BEHAVIOR,{\c&H00FFFFFF&}
+Dialogue: 2,0:00:02.74,0:00:02.79,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}AND{\c&H00FFFFFF&} THE LAST
+Dialogue: 2,0:00:02.79,0:00:02.87,Caption,,0,0,0,,{\pos(500,1460)}AND {\c&H0000D4FF&}THE{\c&H00FFFFFF&} LAST
+Dialogue: 2,0:00:02.87,0:00:03.24,Caption,,0,0,0,,{\pos(500,1460)}AND THE {\c&H0000D4FF&}LAST{\c&H00FFFFFF&}
+Dialogue: 2,0:00:03.17,0:00:03.27,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}ONE{\c&H00FFFFFF&} IS HAPPENING
+Dialogue: 2,0:00:03.27,0:00:03.38,Caption,,0,0,0,,{\pos(500,1460)}ONE {\c&H0000D4FF&}IS{\c&H00FFFFFF&} HAPPENING
+Dialogue: 2,0:00:03.38,0:00:03.81,Caption,,0,0,0,,{\pos(500,1460)}ONE IS {\c&H0000D4FF&}HAPPENING{\c&H00FFFFFF&}
+Dialogue: 2,0:00:03.75,0:00:03.82,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}TO{\c&H00FFFFFF&} YOU RIGHT
+Dialogue: 2,0:00:03.82,0:00:03.99,Caption,,0,0,0,,{\pos(500,1460)}TO {\c&H0000D4FF&}YOU{\c&H00FFFFFF&} RIGHT
+Dialogue: 2,0:00:03.99,0:00:04.25,Caption,,0,0,0,,{\pos(500,1460)}TO YOU {\c&H0000D4FF&}RIGHT{\c&H00FFFFFF&}
+Dialogue: 2,0:00:04.19,0:00:04.53,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}NOW.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:05.02,0:00:05.36,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}MESSED{\c&H00FFFFFF&} UP IN
+Dialogue: 2,0:00:05.36,0:00:05.47,Caption,,0,0,0,,{\pos(500,1460)}MESSED {\c&H0000D4FF&}UP{\c&H00FFFFFF&} IN
+Dialogue: 2,0:00:05.47,0:00:05.63,Caption,,0,0,0,,{\pos(500,1460)}MESSED UP {\c&H0000D4FF&}IN{\c&H00FFFFFF&}
+Dialogue: 2,0:00:05.56,0:00:05.61,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}A{\c&H00FFFFFF&} MEETING?
+Dialogue: 2,0:00:05.61,0:00:06.01,Caption,,0,0,0,,{\pos(500,1460)}A {\c&H0000D4FF&}MEETING?{\c&H00FFFFFF&}
+Dialogue: 2,0:00:06.27,0:00:06.69,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}GOOD.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:06.95,0:00:07.12,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}THE{\c&H00FFFFFF&} PRATFALL
+Dialogue: 2,0:00:07.12,0:00:07.65,Caption,,0,0,0,,{\pos(500,1460)}THE {\c&H0000D4FF&}PRATFALL{\c&H00FFFFFF&}
+Dialogue: 2,0:00:07.59,0:00:07.86,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}EFFECT{\c&H00FFFFFF&} SHOWS
+Dialogue: 2,0:00:07.86,0:00:08.23,Caption,,0,0,0,,{\pos(500,1460)}EFFECT {\c&H0000D4FF&}SHOWS{\c&H00FFFFFF&}
+Dialogue: 2,0:00:08.16,0:00:08.48,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}SKILLED{\c&H00FFFFFF&} PEOPLE
+Dialogue: 2,0:00:08.48,0:00:08.86,Caption,,0,0,0,,{\pos(500,1460)}SKILLED {\c&H0000D4FF&}PEOPLE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:08.79,0:00:09.01,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}SEEM{\c&H00FFFFFF&} MORE LIKABLE
+Dialogue: 2,0:00:09.01,0:00:09.23,Caption,,0,0,0,,{\pos(500,1460)}SEEM {\c&H0000D4FF&}MORE{\c&H00FFFFFF&} LIKABLE
+Dialogue: 2,0:00:09.23,0:00:09.80,Caption,,0,0,0,,{\pos(500,1460)}SEEM MORE {\c&H0000D4FF&}LIKABLE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:09.73,0:00:09.99,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}AFTER{\c&H00FFFFFF&} A SMALL
+Dialogue: 2,0:00:09.99,0:00:10.05,Caption,,0,0,0,,{\pos(500,1460)}AFTER {\c&H0000D4FF&}A{\c&H00FFFFFF&} SMALL
+Dialogue: 2,0:00:10.05,0:00:10.47,Caption,,0,0,0,,{\pos(500,1460)}AFTER A {\c&H0000D4FF&}SMALL{\c&H00FFFFFF&}
+Dialogue: 2,0:00:10.40,0:00:10.87,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}BLUNDER.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:11.36,0:00:11.54,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}IN{\c&H00FFFFFF&} A CORNELL
+Dialogue: 2,0:00:11.54,0:00:11.61,Caption,,0,0,0,,{\pos(500,1460)}IN {\c&H0000D4FF&}A{\c&H00FFFFFF&} CORNELL
+Dialogue: 2,0:00:11.61,0:00:11.99,Caption,,0,0,0,,{\pos(500,1460)}IN A {\c&H0000D4FF&}CORNELL{\c&H00FFFFFF&}
+Dialogue: 2,0:00:11.92,0:00:12.40,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}STUDY,{\c&H00FFFFFF&}
+Dialogue: 2,0:00:12.44,0:00:12.86,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}STUDENTS{\c&H00FFFFFF&} IN AN
+Dialogue: 2,0:00:12.86,0:00:12.98,Caption,,0,0,0,,{\pos(500,1460)}STUDENTS {\c&H0000D4FF&}IN{\c&H00FFFFFF&} AN
+Dialogue: 2,0:00:12.98,0:00:13.13,Caption,,0,0,0,,{\pos(500,1460)}STUDENTS IN {\c&H0000D4FF&}AN{\c&H00FFFFFF&}
+Dialogue: 2,0:00:13.06,0:00:13.67,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}EMBARRASSING{\c&H00FFFFFF&} SHIRT
+Dialogue: 2,0:00:13.67,0:00:14.03,Caption,,0,0,0,,{\pos(500,1460)}EMBARRASSING {\c&H0000D4FF&}SHIRT{\c&H00FFFFFF&}
+Dialogue: 2,0:00:13.96,0:00:14.21,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}GUESSED{\c&H00FFFFFF&} HALF THE
+Dialogue: 2,0:00:14.21,0:00:14.41,Caption,,0,0,0,,{\pos(500,1460)}GUESSED {\c&H0000D4FF&}HALF{\c&H00FFFFFF&} THE
+Dialogue: 2,0:00:14.41,0:00:14.57,Caption,,0,0,0,,{\pos(500,1460)}GUESSED HALF {\c&H0000D4FF&}THE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:14.50,0:00:14.67,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}ROOM{\c&H00FFFFFF&} NOTICED.
+Dialogue: 2,0:00:14.67,0:00:15.16,Caption,,0,0,0,,{\pos(500,1460)}ROOM {\c&H0000D4FF&}NOTICED.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:15.41,0:00:15.73,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}ONLY{\c&H00FFFFFF&} ABOUT A
+Dialogue: 2,0:00:15.73,0:00:15.94,Caption,,0,0,0,,{\pos(500,1460)}ONLY {\c&H0000D4FF&}ABOUT{\c&H00FFFFFF&} A
+Dialogue: 2,0:00:15.94,0:00:16.05,Caption,,0,0,0,,{\pos(500,1460)}ONLY ABOUT {\c&H0000D4FF&}A{\c&H00FFFFFF&}
+Dialogue: 2,0:00:15.98,0:00:16.31,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}QUARTER{\c&H00FFFFFF&} DID.
+Dialogue: 2,0:00:16.31,0:00:16.64,Caption,,0,0,0,,{\pos(500,1460)}QUARTER {\c&H0000D4FF&}DID.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:16.90,0:00:17.14,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}THAT'S{\c&H00FFFFFF&} THE
+Dialogue: 2,0:00:17.14,0:00:17.29,Caption,,0,0,0,,{\pos(500,1460)}THAT'S {\c&H0000D4FF&}THE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:17.22,0:00:17.66,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}SPOTLIGHT{\c&H00FFFFFF&} EFFECT.
+Dialogue: 2,0:00:17.66,0:00:18.13,Caption,,0,0,0,,{\pos(500,1460)}SPOTLIGHT {\c&H0000D4FF&}EFFECT.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:18.63,0:00:18.86,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}WANT{\c&H00FFFFFF&} SOMEONE TO
+Dialogue: 2,0:00:18.86,0:00:19.10,Caption,,0,0,0,,{\pos(500,1460)}WANT {\c&H0000D4FF&}SOMEONE{\c&H00FFFFFF&} TO
+Dialogue: 2,0:00:19.10,0:00:19.24,Caption,,0,0,0,,{\pos(500,1460)}WANT SOMEONE {\c&H0000D4FF&}TO{\c&H00FFFFFF&}
+Dialogue: 2,0:00:19.17,0:00:19.39,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}LIKE{\c&H00FFFFFF&} YOU?
+Dialogue: 2,0:00:19.39,0:00:19.65,Caption,,0,0,0,,{\pos(500,1460)}LIKE {\c&H0000D4FF&}YOU?{\c&H00FFFFFF&}
+Dialogue: 2,0:00:19.90,0:00:20.19,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}ASK{\c&H00FFFFFF&} A SMALL
+Dialogue: 2,0:00:20.19,0:00:20.23,Caption,,0,0,0,,{\pos(500,1460)}ASK {\c&H0000D4FF&}A{\c&H00FFFFFF&} SMALL
+Dialogue: 2,0:00:20.23,0:00:20.58,Caption,,0,0,0,,{\pos(500,1460)}ASK A {\c&H0000D4FF&}SMALL{\c&H00FFFFFF&}
+Dialogue: 2,0:00:20.51,0:00:21.00,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}FAVOR.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:21.25,0:00:21.44,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}THE{\c&H00FFFFFF&} BEN FRANKLIN
+Dialogue: 2,0:00:21.44,0:00:21.63,Caption,,0,0,0,,{\pos(500,1460)}THE {\c&H0000D4FF&}BEN{\c&H00FFFFFF&} FRANKLIN
+Dialogue: 2,0:00:21.63,0:00:22.10,Caption,,0,0,0,,{\pos(500,1460)}THE BEN {\c&H0000D4FF&}FRANKLIN{\c&H00FFFFFF&}
+Dialogue: 2,0:00:22.03,0:00:22.40,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}EFFECT{\c&H00FFFFFF&} SAYS WE
+Dialogue: 2,0:00:22.40,0:00:22.63,Caption,,0,0,0,,{\pos(500,1460)}EFFECT {\c&H0000D4FF&}SAYS{\c&H00FFFFFF&} WE
+Dialogue: 2,0:00:22.63,0:00:22.85,Caption,,0,0,0,,{\pos(500,1460)}EFFECT SAYS {\c&H0000D4FF&}WE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:22.78,0:00:23.09,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}WARM{\c&H00FFFFFF&} UP TO
+Dialogue: 2,0:00:23.09,0:00:23.20,Caption,,0,0,0,,{\pos(500,1460)}WARM {\c&H0000D4FF&}UP{\c&H00FFFFFF&} TO
+Dialogue: 2,0:00:23.20,0:00:23.35,Caption,,0,0,0,,{\pos(500,1460)}WARM UP {\c&H0000D4FF&}TO{\c&H00FFFFFF&}
+Dialogue: 2,0:00:23.28,0:00:23.64,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}PEOPLE{\c&H00FFFFFF&} WE'VE
+Dialogue: 2,0:00:23.64,0:00:23.82,Caption,,0,0,0,,{\pos(500,1460)}PEOPLE {\c&H0000D4FF&}WE'VE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:23.75,0:00:24.12,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}HELPED.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:24.60,0:00:24.79,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}HEAR{\c&H00FFFFFF&} A SONG
+Dialogue: 2,0:00:24.79,0:00:24.85,Caption,,0,0,0,,{\pos(500,1460)}HEAR {\c&H0000D4FF&}A{\c&H00FFFFFF&} SONG
+Dialogue: 2,0:00:24.85,0:00:25.20,Caption,,0,0,0,,{\pos(500,1460)}HEAR A {\c&H0000D4FF&}SONG{\c&H00FFFFFF&}
+Dialogue: 2,0:00:25.14,0:00:25.62,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}ENOUGH{\c&H00FFFFFF&} AND YOU'LL
+Dialogue: 2,0:00:25.62,0:00:25.72,Caption,,0,0,0,,{\pos(500,1460)}ENOUGH {\c&H0000D4FF&}AND{\c&H00FFFFFF&} YOU'LL
+Dialogue: 2,0:00:25.72,0:00:25.89,Caption,,0,0,0,,{\pos(500,1460)}ENOUGH AND {\c&H0000D4FF&}YOU'LL{\c&H00FFFFFF&}
+Dialogue: 2,0:00:25.82,0:00:26.04,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}START{\c&H00FFFFFF&} LIKING IT.
+Dialogue: 2,0:00:26.04,0:00:26.39,Caption,,0,0,0,,{\pos(500,1460)}START {\c&H0000D4FF&}LIKING{\c&H00FFFFFF&} IT.
+Dialogue: 2,0:00:26.39,0:00:26.57,Caption,,0,0,0,,{\pos(500,1460)}START LIKING {\c&H0000D4FF&}IT.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:26.82,0:00:27.08,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}THAT'S{\c&H00FFFFFF&} THE MERE
+Dialogue: 2,0:00:27.08,0:00:27.16,Caption,,0,0,0,,{\pos(500,1460)}THAT'S {\c&H0000D4FF&}THE{\c&H00FFFFFF&} MERE
+Dialogue: 2,0:00:27.16,0:00:27.41,Caption,,0,0,0,,{\pos(500,1460)}THAT'S THE {\c&H0000D4FF&}MERE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:27.34,0:00:27.83,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}EXPOSURE{\c&H00FFFFFF&} EFFECT.
+Dialogue: 2,0:00:27.83,0:00:28.31,Caption,,0,0,0,,{\pos(500,1460)}EXPOSURE {\c&H0000D4FF&}EFFECT.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:28.80,0:00:28.98,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}AND{\c&H00FFFFFF&} THE ONE
+Dialogue: 2,0:00:28.98,0:00:29.07,Caption,,0,0,0,,{\pos(500,1460)}AND {\c&H0000D4FF&}THE{\c&H00FFFFFF&} ONE
+Dialogue: 2,0:00:29.07,0:00:29.28,Caption,,0,0,0,,{\pos(500,1460)}AND THE {\c&H0000D4FF&}ONE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:29.21,0:00:29.59,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}HAPPENING{\c&H00FFFFFF&} NOW:
+Dialogue: 2,0:00:29.59,0:00:29.96,Caption,,0,0,0,,{\pos(500,1460)}HAPPENING {\c&H0000D4FF&}NOW:{\c&H00FFFFFF&}
+Dialogue: 2,0:00:30.17,0:00:30.62,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}UNFINISHED{\c&H00FFFFFF&} THINGS
+Dialogue: 2,0:00:30.62,0:00:30.96,Caption,,0,0,0,,{\pos(500,1460)}UNFINISHED {\c&H0000D4FF&}THINGS{\c&H00FFFFFF&}
+Dialogue: 2,0:00:30.89,0:00:31.19,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}NAG{\c&H00FFFFFF&} AT YOUR
+Dialogue: 2,0:00:31.19,0:00:31.27,Caption,,0,0,0,,{\pos(500,1460)}NAG {\c&H0000D4FF&}AT{\c&H00FFFFFF&} YOUR
+Dialogue: 2,0:00:31.27,0:00:31.44,Caption,,0,0,0,,{\pos(500,1460)}NAG AT {\c&H0000D4FF&}YOUR{\c&H00FFFFFF&}
+Dialogue: 2,0:00:31.37,0:00:31.80,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}BRAIN.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:32.05,0:00:32.31,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}THAT'S{\c&H00FFFFFF&} THE
+Dialogue: 2,0:00:32.31,0:00:32.48,Caption,,0,0,0,,{\pos(500,1460)}THAT'S {\c&H0000D4FF&}THE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:32.41,0:00:32.93,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}ZEIGARNIK{\c&H00FFFFFF&} EFFECT,
+Dialogue: 2,0:00:32.93,0:00:33.41,Caption,,0,0,0,,{\pos(500,1460)}ZEIGARNIK {\c&H0000D4FF&}EFFECT,{\c&H00FFFFFF&}
+Dialogue: 2,0:00:33.59,0:00:33.66,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}AND{\c&H00FFFFFF&} IT'S WHY
+Dialogue: 2,0:00:33.66,0:00:33.78,Caption,,0,0,0,,{\pos(500,1460)}AND {\c&H0000D4FF&}IT'S{\c&H00FFFFFF&} WHY
+Dialogue: 2,0:00:33.78,0:00:33.98,Caption,,0,0,0,,{\pos(500,1460)}AND IT'S {\c&H0000D4FF&}WHY{\c&H00FFFFFF&}
+Dialogue: 2,0:00:33.92,0:00:34.03,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}YOU{\c&H00FFFFFF&} STAYED TILL
+Dialogue: 2,0:00:34.03,0:00:34.33,Caption,,0,0,0,,{\pos(500,1460)}YOU {\c&H0000D4FF&}STAYED{\c&H00FFFFFF&} TILL
+Dialogue: 2,0:00:34.33,0:00:34.55,Caption,,0,0,0,,{\pos(500,1460)}YOU STAYED {\c&H0000D4FF&}TILL{\c&H00FFFFFF&}
+Dialogue: 2,0:00:34.48,0:00:34.56,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}THE{\c&H00FFFFFF&} END.
+Dialogue: 2,0:00:34.56,0:00:34.95,Caption,,0,0,0,,{\pos(500,1460)}THE {\c&H0000D4FF&}END.{\c&H00FFFFFF&}
+Dialogue: 2,0:00:35.43,0:00:35.65,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}WHICH{\c&H00FFFFFF&} ONE HAVE
+Dialogue: 2,0:00:35.65,0:00:35.79,Caption,,0,0,0,,{\pos(500,1460)}WHICH {\c&H0000D4FF&}ONE{\c&H00FFFFFF&} HAVE
+Dialogue: 2,0:00:35.79,0:00:35.94,Caption,,0,0,0,,{\pos(500,1460)}WHICH ONE {\c&H0000D4FF&}HAVE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:35.87,0:00:35.95,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}YOU{\c&H00FFFFFF&} CAUGHT
+Dialogue: 2,0:00:35.95,0:00:36.26,Caption,,0,0,0,,{\pos(500,1460)}YOU {\c&H0000D4FF&}CAUGHT{\c&H00FFFFFF&}
+Dialogue: 2,0:00:36.19,0:00:36.55,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}YOURSELF{\c&H00FFFFFF&} DOING?
+Dialogue: 2,0:00:36.55,0:00:36.91,Caption,,0,0,0,,{\pos(500,1460)}YOURSELF {\c&H0000D4FF&}DOING?{\c&H00FFFFFF&}
+Dialogue: 2,0:00:37.16,0:00:37.57,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}COMMENT{\c&H00FFFFFF&} BELOW,
+Dialogue: 2,0:00:37.57,0:00:37.92,Caption,,0,0,0,,{\pos(500,1460)}COMMENT {\c&H0000D4FF&}BELOW,{\c&H00FFFFFF&}
+Dialogue: 2,0:00:38.17,0:00:38.31,Caption,,0,0,0,,{\pos(500,1460)\fscx85\fscy85\t(0,90,\fscx100\fscy100)}{\c&H0000D4FF&}THEN{\c&H00FFFFFF&} REWATCH THESE
+Dialogue: 2,0:00:38.31,0:00:38.69,Caption,,0,0,0,,{\pos(500,1460)}THEN {\c&H0000D4FF&}REWATCH{\c&H00FFFFFF&} THESE
+Dialogue: 2,0:00:38.69,0:00:39.12,Caption,,0,0,0,,{\pos(500,1460)}THEN REWATCH {\c&H0000D4FF&}THESE{\c&H00FFFFFF&}
